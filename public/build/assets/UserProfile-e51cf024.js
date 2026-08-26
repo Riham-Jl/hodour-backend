@@ -1,0 +1,2 @@
+import{_ as o}from"./UserProfile.vue_vue_type_script_setup_true_lang-d2c58d0b.js";import"./main-f2f3724a.js";import"./VAvatar-df5080d3.js";import"./VImg-f36e5cb5.js";import"./VMenu-b442deec.js";import"./VOverlay-cb96813a.js";import"./easing-9f15041e.js";import"./lazy-f9e7a7fa.js";import"./forwardRefs-8348545e.js";import"./VList-749e2569.js";import"./ssrBoot-41ccc442.js";import"./VDivider-1c5b0f1b.js";import"./VBadge-207db150.js";export{o as default};
+//# sourceMappingURL=UserProfile-e51cf024.js.map

@@ -1,0 +1,732 @@
+{
+  "VAvatar.css": {
+    "file": "assets/VAvatar-0c2eeb2f.css",
+    "src": "VAvatar.css"
+  },
+  "VBadge.css": {
+    "file": "assets/VBadge-e33f3a23.css",
+    "src": "VBadge.css"
+  },
+  "VCard.css": {
+    "file": "assets/VCard-948d992c.css",
+    "src": "VCard.css"
+  },
+  "VDivider.css": {
+    "file": "assets/VDivider-357e019d.css",
+    "src": "VDivider.css"
+  },
+  "VForm.css": {
+    "file": "assets/VForm-3bc768c3.css",
+    "src": "VForm.css"
+  },
+  "VImg.css": {
+    "file": "assets/VImg-b8589eee.css",
+    "src": "VImg.css"
+  },
+  "VList.css": {
+    "file": "assets/VList-124a256e.css",
+    "src": "VList.css"
+  },
+  "VMenu.css": {
+    "file": "assets/VMenu-fe9a8434.css",
+    "src": "VMenu.css"
+  },
+  "VOverlay.css": {
+    "file": "assets/VOverlay-3a294b3a.css",
+    "src": "VOverlay.css"
+  },
+  "VRow.css": {
+    "file": "assets/VRow-a2928905.css",
+    "src": "VRow.css"
+  },
+  "VTextField.css": {
+    "file": "assets/VTextField-eca7236c.css",
+    "src": "VTextField.css"
+  },
+  "VTooltip.css": {
+    "file": "assets/VTooltip-87848aea.css",
+    "src": "VTooltip.css"
+  },
+  "_AppLoadingIndicator.vue_vue_type_script_setup_true_lang-2d73fc81.js": {
+    "file": "assets/AppLoadingIndicator.vue_vue_type_script_setup_true_lang-2d73fc81.js",
+    "imports": [
+      "resources/ts/main.ts"
+    ]
+  },
+  "_I18n.vue_vue_type_script_setup_true_lang-224efa7f.js": {
+    "file": "assets/I18n.vue_vue_type_script_setup_true_lang-224efa7f.js",
+    "imports": [
+      "resources/ts/main.ts",
+      "_VMenu-3cc42ab5.js",
+      "_VList-d6891d09.js"
+    ]
+  },
+  "_NavbarThemeSwitcher.vue_vue_type_script_setup_true_lang-110b9b88.js": {
+    "file": "assets/NavbarThemeSwitcher.vue_vue_type_script_setup_true_lang-110b9b88.js",
+    "imports": [
+      "resources/ts/main.ts",
+      "_VTooltip-d2fff4bf.js",
+      "_VMenu-3cc42ab5.js",
+      "_VList-d6891d09.js"
+    ]
+  },
+  "_UserProfile.vue_vue_type_script_setup_true_lang-8c8f4a20.js": {
+    "assets": [
+      "assets/avatar-1-129659bb.png"
+    ],
+    "file": "assets/UserProfile.vue_vue_type_script_setup_true_lang-8c8f4a20.js",
+    "imports": [
+      "_VAvatar-2cb485a0.js",
+      "_VImg-305e99cd.js",
+      "_VMenu-3cc42ab5.js",
+      "_VList-d6891d09.js",
+      "_VBadge-a55aa3cb.js",
+      "_VDivider-d0795a87.js",
+      "resources/ts/main.ts"
+    ]
+  },
+  "_VAvatar-2cb485a0.js": {
+    "css": [
+      "assets/VAvatar-0c2eeb2f.css"
+    ],
+    "file": "assets/VAvatar-2cb485a0.js",
+    "imports": [
+      "resources/ts/main.ts",
+      "_VImg-305e99cd.js"
+    ]
+  },
+  "_VBadge-a55aa3cb.js": {
+    "css": [
+      "assets/VBadge-e33f3a23.css"
+    ],
+    "file": "assets/VBadge-a55aa3cb.js",
+    "imports": [
+      "resources/ts/main.ts",
+      "_VImg-305e99cd.js"
+    ]
+  },
+  "_VCard-3925e44a.js": {
+    "css": [
+      "assets/VCard-948d992c.css"
+    ],
+    "file": "assets/VCard-3925e44a.js",
+    "imports": [
+      "resources/ts/main.ts",
+      "_VAvatar-2cb485a0.js",
+      "_VCardText-9bea98e4.js",
+      "_VImg-305e99cd.js"
+    ]
+  },
+  "_VCardText-9bea98e4.js": {
+    "file": "assets/VCardText-9bea98e4.js",
+    "imports": [
+      "_VAvatar-2cb485a0.js"
+    ]
+  },
+  "_VDivider-d0795a87.js": {
+    "css": [
+      "assets/VDivider-357e019d.css"
+    ],
+    "file": "assets/VDivider-d0795a87.js",
+    "imports": [
+      "resources/ts/main.ts"
+    ]
+  },
+  "_VForm-c9cea49d.js": {
+    "css": [
+      "assets/VForm-3bc768c3.css"
+    ],
+    "file": "assets/VForm-c9cea49d.js",
+    "imports": [
+      "resources/ts/main.ts",
+      "_VTextField-850ff462.js",
+      "_index-2898f57d.js",
+      "_forwardRefs-8348545e.js"
+    ]
+  },
+  "_VImg-305e99cd.js": {
+    "css": [
+      "assets/VImg-b8589eee.css"
+    ],
+    "file": "assets/VImg-305e99cd.js",
+    "imports": [
+      "resources/ts/main.ts"
+    ]
+  },
+  "_VList-d6891d09.js": {
+    "css": [
+      "assets/VList-124a256e.css"
+    ],
+    "file": "assets/VList-d6891d09.js",
+    "imports": [
+      "resources/ts/main.ts",
+      "_ssrBoot-dee9950d.js",
+      "_VImg-305e99cd.js",
+      "_VAvatar-2cb485a0.js",
+      "_VDivider-d0795a87.js"
+    ]
+  },
+  "_VMenu-3cc42ab5.js": {
+    "css": [
+      "assets/VMenu-fe9a8434.css"
+    ],
+    "file": "assets/VMenu-3cc42ab5.js",
+    "imports": [
+      "_VOverlay-cbf6fcf3.js",
+      "_forwardRefs-8348545e.js",
+      "resources/ts/main.ts"
+    ]
+  },
+  "_VNodeRenderer-591cdaab.js": {
+    "file": "assets/VNodeRenderer-591cdaab.js",
+    "imports": [
+      "resources/ts/main.ts"
+    ]
+  },
+  "_VOverlay-cbf6fcf3.js": {
+    "css": [
+      "assets/VOverlay-3a294b3a.css"
+    ],
+    "file": "assets/VOverlay-cbf6fcf3.js",
+    "imports": [
+      "resources/ts/main.ts",
+      "_easing-9f15041e.js",
+      "_lazy-c190db01.js",
+      "_VImg-305e99cd.js"
+    ]
+  },
+  "_VRow-f81e5bf5.js": {
+    "css": [
+      "assets/VRow-a2928905.css"
+    ],
+    "file": "assets/VRow-f81e5bf5.js",
+    "imports": [
+      "resources/ts/main.ts"
+    ]
+  },
+  "_VSpacer-572b4132.js": {
+    "file": "assets/VSpacer-572b4132.js",
+    "imports": [
+      "_VAvatar-2cb485a0.js"
+    ]
+  },
+  "_VTextField-850ff462.js": {
+    "css": [
+      "assets/VTextField-eca7236c.css"
+    ],
+    "file": "assets/VTextField-850ff462.js",
+    "imports": [
+      "resources/ts/main.ts",
+      "_VImg-305e99cd.js",
+      "_easing-9f15041e.js",
+      "_forwardRefs-8348545e.js"
+    ]
+  },
+  "_VTooltip-d2fff4bf.js": {
+    "css": [
+      "assets/VTooltip-87848aea.css"
+    ],
+    "file": "assets/VTooltip-d2fff4bf.js",
+    "imports": [
+      "_VOverlay-cbf6fcf3.js",
+      "_forwardRefs-8348545e.js",
+      "resources/ts/main.ts"
+    ]
+  },
+  "__plugin-vue_export-helper-c27b6911.js": {
+    "file": "assets/_plugin-vue_export-helper-c27b6911.js"
+  },
+  "_easing-9f15041e.js": {
+    "file": "assets/easing-9f15041e.js"
+  },
+  "_formatters-1588bd0d.js": {
+    "file": "assets/formatters-1588bd0d.js"
+  },
+  "_forwardRefs-8348545e.js": {
+    "file": "assets/forwardRefs-8348545e.js"
+  },
+  "_index-2898f57d.js": {
+    "file": "assets/index-2898f57d.js"
+  },
+  "_lazy-c190db01.js": {
+    "file": "assets/lazy-c190db01.js",
+    "imports": [
+      "resources/ts/main.ts"
+    ]
+  },
+  "_misc-mask-light-f83f077f.js": {
+    "assets": [
+      "assets/misc-mask-dark-d10426f0.png",
+      "assets/misc-mask-light-d25607d4.png"
+    ],
+    "file": "assets/misc-mask-light-f83f077f.js",
+    "imports": [
+      "resources/ts/main.ts"
+    ]
+  },
+  "_ssrBoot-dee9950d.js": {
+    "file": "assets/ssrBoot-dee9950d.js",
+    "imports": [
+      "resources/ts/main.ts"
+    ]
+  },
+  "_useApi-af50e0dd.js": {
+    "file": "assets/useApi-af50e0dd.js",
+    "imports": [
+      "resources/ts/main.ts"
+    ]
+  },
+  "_vue3-perfect-scrollbar.esm-f0745df3.js": {
+    "file": "assets/vue3-perfect-scrollbar.esm-f0745df3.js",
+    "imports": [
+      "resources/ts/main.ts"
+    ]
+  },
+  "_webfontloader-523643f5.js": {
+    "file": "assets/webfontloader-523643f5.js",
+    "isDynamicEntry": true
+  },
+  "resources/images/avatars/avatar-1.png": {
+    "file": "assets/avatar-1-129659bb.png",
+    "src": "resources/images/avatars/avatar-1.png"
+  },
+  "resources/images/avatars/avatar-3.png": {
+    "file": "assets/avatar-3-47317f35.png",
+    "src": "resources/images/avatars/avatar-3.png"
+  },
+  "resources/images/avatars/avatar-4.png": {
+    "file": "assets/avatar-4-b0163f21.png",
+    "src": "resources/images/avatars/avatar-4.png"
+  },
+  "resources/images/avatars/avatar-5.png": {
+    "file": "assets/avatar-5-d340221a.png",
+    "src": "resources/images/avatars/avatar-5.png"
+  },
+  "resources/images/pages/404.png": {
+    "file": "assets/404-c6f3c581.png",
+    "src": "resources/images/pages/404.png"
+  },
+  "resources/images/pages/auth-v2-login-illustration-bordered-dark.png": {
+    "file": "assets/auth-v2-login-illustration-bordered-dark-a595a9b7.png",
+    "src": "resources/images/pages/auth-v2-login-illustration-bordered-dark.png"
+  },
+  "resources/images/pages/auth-v2-login-illustration-bordered-light.png": {
+    "file": "assets/auth-v2-login-illustration-bordered-light-47ee3625.png",
+    "src": "resources/images/pages/auth-v2-login-illustration-bordered-light.png"
+  },
+  "resources/images/pages/auth-v2-login-illustration-dark.png": {
+    "file": "assets/auth-v2-login-illustration-dark-0878e8b9.png",
+    "src": "resources/images/pages/auth-v2-login-illustration-dark.png"
+  },
+  "resources/images/pages/auth-v2-login-illustration-light.png": {
+    "file": "assets/auth-v2-login-illustration-light-d1fd488d.png",
+    "src": "resources/images/pages/auth-v2-login-illustration-light.png"
+  },
+  "resources/images/pages/misc-mask-dark.png": {
+    "file": "assets/misc-mask-dark-d10426f0.png",
+    "src": "resources/images/pages/misc-mask-dark.png"
+  },
+  "resources/images/pages/misc-mask-light.png": {
+    "file": "assets/misc-mask-light-d25607d4.png",
+    "src": "resources/images/pages/misc-mask-light.png"
+  },
+  "resources/images/svg/paypal.svg": {
+    "file": "assets/paypal-01b645d1.svg",
+    "src": "resources/images/svg/paypal.svg"
+  },
+  "resources/ts/@core/components/AppBarSearch.css": {
+    "file": "assets/AppBarSearch-37d35a4d.css",
+    "src": "resources/ts/@core/components/AppBarSearch.css"
+  },
+  "resources/ts/@core/components/AppBarSearch.vue": {
+    "css": [
+      "assets/AppBarSearch-37d35a4d.css"
+    ],
+    "file": "assets/AppBarSearch-eb8d0861.js",
+    "imports": [
+      "resources/ts/main.ts",
+      "_vue3-perfect-scrollbar.esm-f0745df3.js",
+      "_VCard-3925e44a.js",
+      "_VCardText-9bea98e4.js",
+      "_VTextField-850ff462.js",
+      "_VDivider-d0795a87.js",
+      "_VList-d6891d09.js",
+      "_VOverlay-cbf6fcf3.js",
+      "_forwardRefs-8348545e.js",
+      "__plugin-vue_export-helper-c27b6911.js",
+      "_VAvatar-2cb485a0.js",
+      "_VImg-305e99cd.js",
+      "_easing-9f15041e.js",
+      "_ssrBoot-dee9950d.js",
+      "_lazy-c190db01.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/ts/@core/components/AppBarSearch.vue"
+  },
+  "resources/ts/layouts/blank.css": {
+    "file": "assets/blank-3fac9ebf.css",
+    "src": "resources/ts/layouts/blank.css"
+  },
+  "resources/ts/layouts/blank.vue": {
+    "css": [
+      "assets/blank-3fac9ebf.css"
+    ],
+    "file": "assets/blank-b9fb5a5e.js",
+    "imports": [
+      "_AppLoadingIndicator.vue_vue_type_script_setup_true_lang-2d73fc81.js",
+      "resources/ts/main.ts"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/ts/layouts/blank.vue"
+  },
+  "resources/ts/layouts/components/DefaultLayoutWithHorizontalNav.vue": {
+    "file": "assets/DefaultLayoutWithHorizontalNav-6d3b39ea.js",
+    "imports": [
+      "_AppLoadingIndicator.vue_vue_type_script_setup_true_lang-2d73fc81.js",
+      "resources/ts/main.ts",
+      "resources/ts/layouts/components/Footer.vue",
+      "_NavbarThemeSwitcher.vue_vue_type_script_setup_true_lang-110b9b88.js",
+      "_UserProfile.vue_vue_type_script_setup_true_lang-8c8f4a20.js",
+      "_I18n.vue_vue_type_script_setup_true_lang-224efa7f.js",
+      "_VNodeRenderer-591cdaab.js",
+      "_VSpacer-572b4132.js",
+      "__plugin-vue_export-helper-c27b6911.js",
+      "_VTooltip-d2fff4bf.js",
+      "_VOverlay-cbf6fcf3.js",
+      "_easing-9f15041e.js",
+      "_lazy-c190db01.js",
+      "_VImg-305e99cd.js",
+      "_forwardRefs-8348545e.js",
+      "_VMenu-3cc42ab5.js",
+      "_VList-d6891d09.js",
+      "_ssrBoot-dee9950d.js",
+      "_VAvatar-2cb485a0.js",
+      "_VDivider-d0795a87.js",
+      "_VBadge-a55aa3cb.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/ts/layouts/components/DefaultLayoutWithHorizontalNav.vue"
+  },
+  "resources/ts/layouts/components/DefaultLayoutWithVerticalNav.vue": {
+    "file": "assets/DefaultLayoutWithVerticalNav-70da7d0a.js",
+    "imports": [
+      "_AppLoadingIndicator.vue_vue_type_script_setup_true_lang-2d73fc81.js",
+      "resources/ts/main.ts",
+      "resources/ts/layouts/components/Footer.vue",
+      "_NavbarThemeSwitcher.vue_vue_type_script_setup_true_lang-110b9b88.js",
+      "_UserProfile.vue_vue_type_script_setup_true_lang-8c8f4a20.js",
+      "_I18n.vue_vue_type_script_setup_true_lang-224efa7f.js",
+      "_vue3-perfect-scrollbar.esm-f0745df3.js",
+      "_VNodeRenderer-591cdaab.js",
+      "__plugin-vue_export-helper-c27b6911.js",
+      "_VSpacer-572b4132.js",
+      "_VTooltip-d2fff4bf.js",
+      "_VOverlay-cbf6fcf3.js",
+      "_easing-9f15041e.js",
+      "_lazy-c190db01.js",
+      "_VImg-305e99cd.js",
+      "_forwardRefs-8348545e.js",
+      "_VMenu-3cc42ab5.js",
+      "_VList-d6891d09.js",
+      "_ssrBoot-dee9950d.js",
+      "_VAvatar-2cb485a0.js",
+      "_VDivider-d0795a87.js",
+      "_VBadge-a55aa3cb.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/ts/layouts/components/DefaultLayoutWithVerticalNav.vue"
+  },
+  "resources/ts/layouts/components/Footer.vue": {
+    "file": "assets/Footer-106ed798.js",
+    "imports": [
+      "__plugin-vue_export-helper-c27b6911.js",
+      "resources/ts/main.ts"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/ts/layouts/components/Footer.vue"
+  },
+  "resources/ts/layouts/components/NavBarNotifications.css": {
+    "file": "assets/NavBarNotifications-56006407.css",
+    "src": "resources/ts/layouts/components/NavBarNotifications.css"
+  },
+  "resources/ts/layouts/components/NavBarNotifications.vue": {
+    "assets": [
+      "assets/avatar-3-47317f35.png",
+      "assets/avatar-4-b0163f21.png",
+      "assets/avatar-5-d340221a.png",
+      "assets/paypal-01b645d1.svg"
+    ],
+    "css": [
+      "assets/NavBarNotifications-56006407.css"
+    ],
+    "file": "assets/NavBarNotifications-fda38aae.js",
+    "imports": [
+      "_formatters-1588bd0d.js",
+      "resources/ts/main.ts",
+      "_vue3-perfect-scrollbar.esm-f0745df3.js",
+      "_VBadge-a55aa3cb.js",
+      "_VMenu-3cc42ab5.js",
+      "_VCard-3925e44a.js",
+      "_VTooltip-d2fff4bf.js",
+      "_VDivider-d0795a87.js",
+      "_VList-d6891d09.js",
+      "_VAvatar-2cb485a0.js",
+      "_VImg-305e99cd.js",
+      "_VOverlay-cbf6fcf3.js",
+      "_easing-9f15041e.js",
+      "_lazy-c190db01.js",
+      "_forwardRefs-8348545e.js",
+      "_VCardText-9bea98e4.js",
+      "_ssrBoot-dee9950d.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/ts/layouts/components/NavBarNotifications.vue"
+  },
+  "resources/ts/layouts/components/NavSearchBar.css": {
+    "file": "assets/NavSearchBar-deb63ac1.css",
+    "src": "resources/ts/layouts/components/NavSearchBar.css"
+  },
+  "resources/ts/layouts/components/NavSearchBar.vue": {
+    "css": [
+      "assets/NavSearchBar-deb63ac1.css"
+    ],
+    "dynamicImports": [
+      "resources/ts/@core/components/AppBarSearch.vue"
+    ],
+    "file": "assets/NavSearchBar-4d825138.js",
+    "imports": [
+      "resources/ts/main.ts",
+      "_index-2898f57d.js",
+      "_useApi-af50e0dd.js",
+      "_VCardText-9bea98e4.js",
+      "_VRow-f81e5bf5.js",
+      "_VList-d6891d09.js",
+      "__plugin-vue_export-helper-c27b6911.js",
+      "_VAvatar-2cb485a0.js",
+      "_VImg-305e99cd.js",
+      "_ssrBoot-dee9950d.js",
+      "_VDivider-d0795a87.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/ts/layouts/components/NavSearchBar.vue"
+  },
+  "resources/ts/layouts/components/NavbarShortcuts.css": {
+    "file": "assets/NavbarShortcuts-28a25ad1.css",
+    "src": "resources/ts/layouts/components/NavbarShortcuts.css"
+  },
+  "resources/ts/layouts/components/NavbarShortcuts.vue": {
+    "css": [
+      "assets/NavbarShortcuts-28a25ad1.css"
+    ],
+    "file": "assets/NavbarShortcuts-524e8145.js",
+    "imports": [
+      "_vue3-perfect-scrollbar.esm-f0745df3.js",
+      "resources/ts/main.ts",
+      "_VMenu-3cc42ab5.js",
+      "_VCard-3925e44a.js",
+      "_VDivider-d0795a87.js",
+      "_VRow-f81e5bf5.js",
+      "_VAvatar-2cb485a0.js",
+      "_VOverlay-cbf6fcf3.js",
+      "_easing-9f15041e.js",
+      "_lazy-c190db01.js",
+      "_VImg-305e99cd.js",
+      "_forwardRefs-8348545e.js",
+      "_VCardText-9bea98e4.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/ts/layouts/components/NavbarShortcuts.vue"
+  },
+  "resources/ts/layouts/components/NavbarThemeSwitcher.vue": {
+    "file": "assets/NavbarThemeSwitcher-f1c86f8f.js",
+    "imports": [
+      "_NavbarThemeSwitcher.vue_vue_type_script_setup_true_lang-110b9b88.js",
+      "resources/ts/main.ts",
+      "_VTooltip-d2fff4bf.js",
+      "_VOverlay-cbf6fcf3.js",
+      "_easing-9f15041e.js",
+      "_lazy-c190db01.js",
+      "_VImg-305e99cd.js",
+      "_forwardRefs-8348545e.js",
+      "_VMenu-3cc42ab5.js",
+      "_VList-d6891d09.js",
+      "_ssrBoot-dee9950d.js",
+      "_VAvatar-2cb485a0.js",
+      "_VDivider-d0795a87.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/ts/layouts/components/NavbarThemeSwitcher.vue"
+  },
+  "resources/ts/layouts/components/UserProfile.vue": {
+    "file": "assets/UserProfile-28749d6a.js",
+    "imports": [
+      "_UserProfile.vue_vue_type_script_setup_true_lang-8c8f4a20.js",
+      "_VAvatar-2cb485a0.js",
+      "resources/ts/main.ts",
+      "_VImg-305e99cd.js",
+      "_VMenu-3cc42ab5.js",
+      "_VOverlay-cbf6fcf3.js",
+      "_easing-9f15041e.js",
+      "_lazy-c190db01.js",
+      "_forwardRefs-8348545e.js",
+      "_VList-d6891d09.js",
+      "_ssrBoot-dee9950d.js",
+      "_VDivider-d0795a87.js",
+      "_VBadge-a55aa3cb.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/ts/layouts/components/UserProfile.vue"
+  },
+  "resources/ts/main.css": {
+    "file": "assets/main-dd5865fc.css",
+    "src": "resources/ts/main.css"
+  },
+  "resources/ts/main.ts": {
+    "css": [
+      "assets/main-dd5865fc.css"
+    ],
+    "dynamicImports": [
+      "resources/ts/pages/index.vue",
+      "resources/ts/pages/[...error].vue",
+      "resources/ts/pages/login.vue",
+      "resources/ts/pages/users/list/index.vue",
+      "resources/ts/pages/users/view/[id].vue",
+      "resources/ts/layouts/components/DefaultLayoutWithHorizontalNav.vue",
+      "resources/ts/layouts/components/DefaultLayoutWithVerticalNav.vue",
+      "resources/ts/layouts/blank.vue",
+      "resources/ts/layouts/components/DefaultLayoutWithHorizontalNav.vue",
+      "resources/ts/layouts/components/DefaultLayoutWithVerticalNav.vue",
+      "resources/ts/layouts/components/Footer.vue",
+      "resources/ts/layouts/components/NavBarNotifications.vue",
+      "resources/ts/layouts/components/NavbarShortcuts.vue",
+      "resources/ts/layouts/components/NavbarThemeSwitcher.vue",
+      "resources/ts/layouts/components/NavSearchBar.vue",
+      "resources/ts/layouts/components/UserProfile.vue",
+      "_webfontloader-523643f5.js"
+    ],
+    "file": "assets/main-a8c1be79.js",
+    "isEntry": true,
+    "src": "resources/ts/main.ts"
+  },
+  "resources/ts/pages/[...error].css": {
+    "file": "assets/_...error_-0c2ed886.css",
+    "src": "resources/ts/pages/[...error].css"
+  },
+  "resources/ts/pages/[...error].vue": {
+    "assets": [
+      "assets/404-c6f3c581.png"
+    ],
+    "css": [
+      "assets/_...error_-0c2ed886.css"
+    ],
+    "file": "assets/_...error_-c1f88ebf.js",
+    "imports": [
+      "resources/ts/main.ts",
+      "_misc-mask-light-f83f077f.js",
+      "_VImg-305e99cd.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/ts/pages/[...error].vue"
+  },
+  "resources/ts/pages/index.vue": {
+    "file": "assets/index-43342db7.js",
+    "imports": [
+      "__plugin-vue_export-helper-c27b6911.js",
+      "resources/ts/main.ts"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/ts/pages/index.vue"
+  },
+  "resources/ts/pages/login.css": {
+    "file": "assets/login-69d90b9f.css",
+    "src": "resources/ts/pages/login.css"
+  },
+  "resources/ts/pages/login.vue": {
+    "assets": [
+      "assets/auth-v2-login-illustration-bordered-dark-a595a9b7.png",
+      "assets/auth-v2-login-illustration-bordered-light-47ee3625.png",
+      "assets/auth-v2-login-illustration-dark-0878e8b9.png",
+      "assets/auth-v2-login-illustration-light-d1fd488d.png"
+    ],
+    "css": [
+      "assets/login-69d90b9f.css"
+    ],
+    "file": "assets/login-16270ae1.js",
+    "imports": [
+      "_VForm-c9cea49d.js",
+      "resources/ts/main.ts",
+      "_misc-mask-light-f83f077f.js",
+      "_VNodeRenderer-591cdaab.js",
+      "_VRow-f81e5bf5.js",
+      "_VImg-305e99cd.js",
+      "_VCard-3925e44a.js",
+      "_VCardText-9bea98e4.js",
+      "_VTextField-850ff462.js",
+      "_index-2898f57d.js",
+      "_forwardRefs-8348545e.js",
+      "_VAvatar-2cb485a0.js",
+      "_easing-9f15041e.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/ts/pages/login.vue"
+  },
+  "resources/ts/pages/users/list/index.css": {
+    "file": "assets/index-48467210.css",
+    "src": "resources/ts/pages/users/list/index.css"
+  },
+  "resources/ts/pages/users/list/index.vue": {
+    "css": [
+      "assets/index-48467210.css"
+    ],
+    "file": "assets/index-1fa9d941.js",
+    "imports": [
+      "_formatters-1588bd0d.js",
+      "_VForm-c9cea49d.js",
+      "_VTextField-850ff462.js",
+      "resources/ts/main.ts",
+      "_forwardRefs-8348545e.js",
+      "_VList-d6891d09.js",
+      "_VImg-305e99cd.js",
+      "_VOverlay-cbf6fcf3.js",
+      "_VMenu-3cc42ab5.js",
+      "_VAvatar-2cb485a0.js",
+      "_VSpacer-572b4132.js",
+      "_vue3-perfect-scrollbar.esm-f0745df3.js",
+      "_ssrBoot-dee9950d.js",
+      "_VCard-3925e44a.js",
+      "_VCardText-9bea98e4.js",
+      "_VRow-f81e5bf5.js",
+      "_useApi-af50e0dd.js",
+      "_index-2898f57d.js",
+      "_VDivider-d0795a87.js",
+      "_easing-9f15041e.js",
+      "_lazy-c190db01.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/ts/pages/users/list/index.vue"
+  },
+  "resources/ts/pages/users/view/[id].css": {
+    "file": "assets/_id_-baf8bcc1.css",
+    "src": "resources/ts/pages/users/view/[id].css"
+  },
+  "resources/ts/pages/users/view/[id].vue": {
+    "css": [
+      "assets/_id_-baf8bcc1.css"
+    ],
+    "file": "assets/_id_-544e9c5c.js",
+    "imports": [
+      "resources/ts/main.ts",
+      "_useApi-af50e0dd.js",
+      "_VRow-f81e5bf5.js",
+      "_VCard-3925e44a.js",
+      "_easing-9f15041e.js",
+      "_lazy-c190db01.js",
+      "_ssrBoot-dee9950d.js",
+      "_VImg-305e99cd.js",
+      "_VAvatar-2cb485a0.js",
+      "_VCardText-9bea98e4.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "resources/ts/pages/users/view/[id].vue"
+  }
+}
